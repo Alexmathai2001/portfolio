@@ -13,7 +13,7 @@ const Content = () => {
   const emailAddress = "alexmathai07@gmail.com"
   const handleDownload = () => {
     const element = document.createElement("a");
-    element.setAttribute("href", "https://drive.google.com/file/d/1jjzJVz-IRVVTAyOl5UuySLW2_HG0vAbt/view?usp=sharing");
+    element.setAttribute("href", "https://drive.google.com/file/d/1DDyEaTCt8EsqHABIsg_is9IAsg6G8m12/view?usp=sharing");
     element.setAttribute("download", "Alex_Mathai_Resume.pdf");
     document.body.appendChild(element);
     element.click();
