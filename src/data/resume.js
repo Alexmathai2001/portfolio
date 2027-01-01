@@ -4,7 +4,7 @@ export const profile = {
   location: "Kochi, India",
   company: "Hatio Innovations",
   summary:
-    "Backend Java Developer with over 2.3 years of experience building enterprise microservices for high-volume financial transactions. Contributed to systems supporting 1M+ daily BBPS transactions, with expertise in Spring Boot, Apache Kafka, OracleDB, and scalable payment processing. Experienced in production support, rolling and canary deployments.",
+    "Backend Java Developer with 3 years of experience building enterprise microservices for high-volume financial transactions. Contributed to systems supporting 1M+ daily BBPS transactions, with expertise in Spring Boot, Apache Kafka, OracleDB, and scalable payment processing. Experienced in production support, rolling and canary deployments.",
 };
 
 export const stats = [
